@@ -1,0 +1,10 @@
+# Exclude Tomcat runtime directory
+/tomcat9/
+
+# Exclude extracted WAR directory
+/extracted_war/
+
+# Exclude log and temp files
+/import.log
+*.log
+*.tmp
